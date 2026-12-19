@@ -27,11 +27,13 @@ export function HeaderNav() {
         </nav>
         <a
           href="https://cinderandcrown.si"
-          className="max-w-[9.5rem] shrink-0 text-right font-mono text-[9px] leading-4 tracking-[0.08em] text-gold hover:text-white sm:max-w-none sm:whitespace-nowrap sm:text-[10px] sm:tracking-[0.12em]"
+          className="shrink-0 text-right font-mono text-[9px] leading-4 tracking-[0.08em] text-gold hover:text-white sm:text-[10px] sm:tracking-[0.12em]"
           target="_blank"
           rel="noreferrer"
         >
-          a division of Cinder &amp; Crown LLC
+          <span className="block sm:hidden">a division of</span>
+          <span className="block sm:hidden">Cinder &amp; Crown LLC</span>
+          <span className="hidden whitespace-nowrap sm:inline">a division of Cinder &amp; Crown LLC</span>
         </a>
       </div>
     </header>
