@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: If you use LOGOS Labs receipts or software, please cite this archive.
+message: If you use LOGOS Labs receipts, hardware data, or software, please cite this archive.
 title: "LOGOS Labs: Open Quantum Receipts from ibm_kingston"
+version: "0.2.0"
 type: software
 authors:
   - family-names: Will
@@ -13,10 +14,15 @@ date-released: "2026-12-19"
 keywords:
   - quantum computing
   - CHSH
+  - dynamical decoupling
+  - XY4
+  - Fibonacci
   - IBM Quantum
   - Heron r2
   - open science
 abstract: >
   Open-source LOGOS Labs archive from Cinder & Crown LLC. Includes verified
-  CHSH Bell tests on the 156-qubit ibm_kingston Heron r2 processor, local
-  Qiskit Aer and QuTiP experiments, and an interactive research sandbox.
+  CHSH Bell tests and an interleaved Periodic XY4 vs. Fibonacci-timed dynamical
+  decoupling hardware study (Job dcjfoqe3bgfs73dp121g, Qubit 91) on the
+  156-qubit ibm_kingston Heron r2 processor, local Qiskit Aer and QuTiP
+  experiments, and an interactive research sandbox.

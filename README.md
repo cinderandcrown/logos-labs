@@ -41,9 +41,21 @@ Champion pair calibration, selected out of 176 pairs:
 
 Primes, prime+fib, and prime XOR fib sat near the random baseline. Pure Fibonacci collapsed because Fibonacci ratios approach integers. That is arithmetic, not new physics.
 
-### Experiment 03
+### Experiment 03 & 03b — Dynamical Decoupling (Simulation → Real Hardware)
 
-Local QuTiP comparison of XY4 versus Fibonacci-timed dynamical decoupling. $0, no IBM runtime. Script: `experiments/exp03_dd_xy4_vs_fibonacci.py`.
+- **Exp 03 (local QuTiP sim, $0):** Periodic XY4 beat Fibonacci-timed pulses at matched pulse counts (4p: `500.2` vs `375.8 µs`; 12p: `569.5` vs `538.2 µs`). Script: `experiments/exp03_dd_xy4_vs_fibonacci.py`.
+- **Exp 03b (real `ibm_kingston` hardware, Job `dcjfoqe3bgfs73dp121g`, Qubit 91):** 42 interleaved circuits × 1,536 shots (`0.462 RU`, 25.6 s QPU). Periodic XY4 beat Fibonacci at **both** matched pulse counts on real superconducting hardware:
+
+| Sequence | Pulses | P(|+>) at 150 µs | Fitted T2_eff (µs) | R² |
+| --- | ---: | ---: | ---: | ---: |
+| FID baseline | 0 | 0.393 ± 0.012 | 33.5 ± 1.4 | 0.857 |
+| Fibonacci-4 (`ABAAB`) | 4 | 0.596 ± 0.013 | 101.7 ± 3.7 | 0.986 |
+| Fibonacci-12 | 12 | 0.641 ± 0.012 | 120.4 ± 4.3 | 0.989 |
+| Hahn Echo | 1 | 0.667 ± 0.012 | 124.2 ± 4.4 | 0.992 |
+| **Periodic XY4** | 4 | 0.657 ± 0.012 | **129.4 ± 4.6** | 0.998 |
+| **Periodic XY4 × 3** | 12 | **0.692 ± 0.012** | **134.7 ± 4.8** | 0.983 |
+
+Scripts: `experiments/exp03b_ibm_dd_hardware.py`, `experiments/plot_exp03b_ibm_dd.py`, `experiments/run_local_sweep.py`. Raw receipt: `data/exp03b_ibm_dd_hardware.json`. Chart: `public/receipts/exp03b_ibm_dd_hardware.png`.
 
 ## Interactive web sandbox
 
