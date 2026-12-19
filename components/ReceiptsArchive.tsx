@@ -35,6 +35,13 @@ const RECEIPTS = [
     src: "/receipts/exp02_prime_fib_circuit.png",
     caption: "Prime-phase circuit used for the local Aer/QuTiP study.",
   },
+  {
+    id: "exp03b",
+    title: "Exp 03b · XY4 vs Fibonacci on hardware",
+    src: "/receipts/exp03b_ibm_dd_hardware.png",
+    caption:
+      "ibm_kingston job dcjfoqe3bgfs73dp121g, Qubit 91: periodic XY4 held coherence to 129.4 ± 4.6 µs (4 pulses) and 134.7 ± 4.8 µs (12 pulses), beating Fibonacci-4 (101.7 ± 3.7 µs) and Fibonacci-12 (120.4 ± 4.3 µs). No pulses: 33.5 ± 1.4 µs.",
+  },
 ] as const;
 
 const BIBTEX = `@misc{will2026logoslabs,
@@ -43,7 +50,7 @@ const BIBTEX = `@misc{will2026logoslabs,
   year         = {2026},
   publisher    = {Cinder \\& Crown LLC},
   howpublished = {\\url{https://github.com/cinderandcrown/logos-labs}},
-  note         = {IBM Quantum jobs dcjd3vu3bgfs73dotnd0 and dcjdg7cs3rfc73basd70}
+  note         = {IBM Quantum jobs dcjd3vu3bgfs73dotnd0, dcjdg7cs3rfc73basd70, and dcjfoqe3bgfs73dp121g}
 }`;
 
 export function ReceiptsArchive() {

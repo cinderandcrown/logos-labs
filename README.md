@@ -5,6 +5,7 @@ Open-source quantum research from **Cinder & Crown LLC**.
 LOGOS Labs publishes verified IBM Quantum receipts, local Qiskit/QuTiP experiments, and an interactive browser sandbox. The founding brief is simple: **PC 2.0 — quantum computers on your desk**, with every hardware claim tied to a job ID.
 
 - Organization: [https://cinderandcrown.si](https://cinderandcrown.si)
+- Live app: [https://logoslabs.cinderandcrown.si](https://logoslabs.cinderandcrown.si)
 - Repository: [https://github.com/cinderandcrown/logos-labs](https://github.com/cinderandcrown/logos-labs)
 - License: MIT
 
