@@ -11,7 +11,7 @@ export function HeaderNav() {
   return (
     <header className="sticky top-0 z-30 border-b border-cyan/15 bg-[#08090C]/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:px-6">
-        <a href="#hero" className="flex min-w-0 items-center" aria-label="LOGOS Labs home">
+        <a href="#hero" className="flex min-w-0 items-center" aria-label="LOGOS Quantum Labs home">
           <LogosBrandMark size={34} />
         </a>
         <nav className="hidden items-center gap-5 md:flex">
@@ -27,11 +27,11 @@ export function HeaderNav() {
         </nav>
         <a
           href="https://cinderandcrown.si"
-          className="shrink-0 whitespace-nowrap font-mono text-[10px] tracking-[0.18em] text-gold hover:text-white"
+          className="max-w-[9.5rem] shrink-0 text-right font-mono text-[9px] leading-4 tracking-[0.08em] text-gold hover:text-white sm:max-w-none sm:whitespace-nowrap sm:text-[10px] sm:tracking-[0.12em]"
           target="_blank"
           rel="noreferrer"
         >
-          CINDER & CROWN LLC
+          a division of Cinder &amp; Crown LLC
         </a>
       </div>
     </header>

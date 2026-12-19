@@ -1,6 +1,6 @@
 r"""
-LOGOS LAB - Reusable Local Dynamical Decoupling Parameter Sweep Runner
-Cinder & Crown QR Labs / LOGOS LAB - Station 3 (Phoenix rig)
+LOGOS Quantum Labs - Reusable Local Dynamical Decoupling Parameter Sweep Runner
+LOGOS Quantum Labs, a division of Cinder & Crown LLC - Station 3 (Phoenix rig)
 
 Runs fast, zero-RU local Monte Carlo sweeps of dynamical decoupling pulse sequences
 across noise correlation times (tau_c) and pulse flip-angle errors (eps) on the Phoenix rig,
@@ -117,7 +117,7 @@ def simulate_sequence(seq_name, times_us, tau_c_us, sigma_rad_per_us, t1_us, eps
 
 
 def main():
-    ap = argparse.ArgumentParser(description="LOGOS Labs reusable local DD parameter sweep")
+    ap = argparse.ArgumentParser(description="LOGOS Quantum Labs reusable local DD parameter sweep")
     ap.add_argument("--sequences", default="FID,Hahn,XY4,Fibonacci,UDD4,XY4x3,Fib12")
     ap.add_argument("--tau-list", default="10,50,200", help="OU noise correlation times in us")
     ap.add_argument("--eps-list", default="0.0,0.02", help="Pulse flip-angle error fractions")
@@ -167,7 +167,7 @@ def main():
             json.dump(payload, f, indent=2)
 
     lines = [
-        f"# LOGOS Labs Local DD Sweep ({stamp})",
+        f"# LOGOS Quantum Labs Local DD Sweep ({stamp})",
         f"- Trajectories: {args.trajectories}, T1={args.t1} us, sigma={args.sigma} rad/us, runtime={payload['runtime_s']} s",
         "",
         "| tau_c (us) | eps | Winner | Winner T2_eff (us) | XY4 T2 (us) | Fib4 T2 (us) | XY4x3 T2 (us) | Fib12 T2 (us) |",

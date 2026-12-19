@@ -1,8 +1,8 @@
-# LOGOS Labs
+# LOGOS Quantum Labs
 
-Open-source quantum research from **Cinder & Crown LLC**.
+**LOGOS Quantum Labs** is a division of **Cinder & Crown LLC**.
 
-LOGOS Labs publishes verified IBM Quantum receipts, local Qiskit/QuTiP experiments, and an interactive browser sandbox. The founding brief is simple: **PC 2.0 — quantum computers on your desk**, with every hardware claim tied to a job ID.
+LOGOS Quantum Labs publishes verified IBM Quantum receipts, local Qiskit/QuTiP experiments, and an interactive browser sandbox. The founding brief is simple: **PC 2.0 — quantum computers on your desk**, with every hardware claim tied to a job ID.
 
 - Organization: [https://cinderandcrown.si](https://cinderandcrown.si)
 - Live app: [https://logoslabs.cinderandcrown.si](https://logoslabs.cinderandcrown.si)
@@ -102,4 +102,4 @@ See `CITATION.cff`. Machine-readable receipts live in `data/receipts.json`. Char
 
 ## Contact
 
-Cinder & Crown LLC — [https://cinderandcrown.si](https://cinderandcrown.si)
+LOGOS Quantum Labs, a division of Cinder & Crown LLC — [https://cinderandcrown.si](https://cinderandcrown.si)

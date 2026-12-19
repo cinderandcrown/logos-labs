@@ -1,5 +1,5 @@
 r"""
-LOGOS LAB - Experiment 3b publication-grade dark-theme chart
+LOGOS Quantum Labs - Experiment 3b publication-grade dark-theme chart
 Plots real ibm_kingston Qubit 91 XY4 vs Fibonacci dynamical decoupling hardware results.
 """
 import json
@@ -61,7 +61,7 @@ ru_rem = data["usage_after"].get("usage_remaining_ru", 9.3015)
 
 fig.text(
     0.06, 0.945,
-    "LOGOS LABS  |  EXPERIMENT 3B: PERIODIC XY4 vs FIBONACCI DYNAMICAL DECOUPLING",
+    "LOGOS QUANTUM LABS  |  EXPERIMENT 3B: PERIODIC XY4 vs FIBONACCI DYNAMICAL DECOUPLING",
     fontsize=14.5, fontweight="bold", color=TEXT,
 )
 fig.text(

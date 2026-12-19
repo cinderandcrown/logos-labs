@@ -1,5 +1,5 @@
 {
-  "experiment": "LOGOS LAB Experiment 3b - XY4 vs Fibonacci DD on IBM Quantum hardware",
+  "experiment": "LOGOS Quantum Labs Experiment 3b - XY4 vs Fibonacci DD on IBM Quantum hardware",
   "job_id": "dcjfoqe3bgfs73dp121g",
   "backend": "ibm_kingston",
   "qubit": 91,

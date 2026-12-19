@@ -46,9 +46,9 @@ const RECEIPTS = [
 
 const BIBTEX = `@misc{will2026logoslabs,
   author       = {Nicholas Will},
-  title        = {LOGOS Labs: Open Quantum Receipts from ibm\\_kingston},
+  title        = {LOGOS Quantum Labs: Open Quantum Receipts from ibm\\_kingston},
   year         = {2026},
-  publisher    = {Cinder \\& Crown LLC},
+  publisher    = {LOGOS Quantum Labs, a division of Cinder \\& Crown LLC},
   howpublished = {\\url{https://github.com/cinderandcrown/logos-labs}},
   note         = {IBM Quantum jobs dcjd3vu3bgfs73dotnd0, dcjdg7cs3rfc73basd70, and dcjfoqe3bgfs73dp121g}
 }`;
