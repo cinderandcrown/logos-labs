@@ -95,8 +95,8 @@ export function BlochSandbox() {
 
       <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="relative grid gap-4 md:grid-cols-2">
-          <BlochSphere label="q0" vector={bloch[0]} tint="#00f0ff" />
-          <BlochSphere label="q1" vector={bloch[1]} tint="#9b5cff" />
+          <BlochSphere label="q0" vector={bloch[0]} tint="#00E5FF" />
+          <BlochSphere label="q1" vector={bloch[1]} tint="#0047FF" />
           <div className="bridge-pulse pointer-events-none absolute left-1/2 top-1/2 hidden h-px w-24 -translate-x-1/2 bg-gradient-to-r from-cyan via-white to-violet md:block" />
         </div>
 
@@ -211,7 +211,7 @@ function BlochSphere({
       ctx.fill();
 
       const phase = Math.atan2(v.y, v.x);
-      ctx.strokeStyle = "#ffd166";
+      ctx.strokeStyle = "#FF3B00";
       ctx.beginPath();
       ctx.arc(cx, cy, R + 10, phase - 0.35, phase + 0.35);
       ctx.stroke();

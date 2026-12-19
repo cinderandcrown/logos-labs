@@ -58,7 +58,7 @@ export function QuantumFieldCanvas() {
         vx: (Math.random() - 0.5) * 0.35,
         vy: (Math.random() - 0.5) * 0.35,
         life: 80 + Math.random() * 140,
-        hue: Math.random() > 0.82 ? 46 : Math.random() > 0.5 ? 186 : 268,
+        hue: Math.random() > 0.82 ? 14 : Math.random() > 0.5 ? 186 : 224,
       });
     };
 
@@ -68,7 +68,7 @@ export function QuantumFieldCanvas() {
       ctx.beginPath();
       ctx.rect(0, horizon, width, height - horizon);
       ctx.clip();
-      ctx.strokeStyle = "rgba(0, 240, 255, 0.28)";
+      ctx.strokeStyle = "rgba(0, 229, 255, 0.28)";
       ctx.lineWidth = 1;
       const vanishX = width * (0.5 + (pointer.x - 0.5) * 0.08);
       for (let i = -18; i <= 18; i += 1) {
@@ -93,9 +93,9 @@ export function QuantumFieldCanvas() {
 
     const drawWaves = (t: number) => {
       const layers = [
-        { amp: 34, freq: 0.012, speed: 1.1, color: "rgba(0,240,255,0.78)", y: height * 0.34 },
-        { amp: 24, freq: 0.018, speed: -0.8, color: "rgba(155,92,255,0.62)", y: height * 0.38 },
-        { amp: 16, freq: 0.01, speed: 0.55, color: "rgba(255,209,102,0.42)", y: height * 0.31 },
+        { amp: 34, freq: 0.012, speed: 1.1, color: "rgba(0,229,255,0.78)", y: height * 0.34 },
+        { amp: 24, freq: 0.018, speed: -0.8, color: "rgba(0,71,255,0.62)", y: height * 0.38 },
+        { amp: 16, freq: 0.01, speed: 0.55, color: "rgba(255,59,0,0.38)", y: height * 0.31 },
       ];
       for (const layer of layers) {
         ctx.beginPath();
@@ -126,9 +126,9 @@ export function QuantumFieldCanvas() {
         height * 0.3,
         Math.max(width, height) * 0.7,
       );
-      gradient.addColorStop(0, "rgba(0, 240, 255, 0.16)");
-      gradient.addColorStop(0.45, "rgba(155, 92, 255, 0.10)");
-      gradient.addColorStop(1, "rgba(3, 5, 10, 0)");
+      gradient.addColorStop(0, "rgba(0, 229, 255, 0.16)");
+      gradient.addColorStop(0.45, "rgba(0, 71, 255, 0.12)");
+      gradient.addColorStop(1, "rgba(8, 9, 12, 0)");
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, width, height);
 

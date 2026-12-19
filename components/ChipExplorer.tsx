@@ -60,7 +60,7 @@ export function ChipExplorer() {
                   y1={pa.y}
                   x2={pb.x}
                   y2={pb.y}
-                  stroke={champion ? "#ffd166" : active ? "#00f0ff" : "rgba(0,240,255,0.28)"}
+                  stroke={champion ? "#FF3B00" : active ? "#00E5FF" : "rgba(0,229,255,0.28)"}
                   strokeWidth={champion ? 3.4 : active ? 2.4 : 1.2}
                   className="cursor-pointer"
                   onClick={() => setSelection({ kind: "edge", a, b })}
@@ -81,15 +81,15 @@ export function ChipExplorer() {
                     cx={p.x}
                     cy={p.y}
                     r={champion ? 9 : 6.5}
-                    fill={champion ? "#ffd166" : active ? "#00f0ff" : "#071018"}
-                    stroke={champion ? "#ffd166" : "#00f0ff"}
+                    fill={champion ? "#FF3B00" : active ? "#00E5FF" : "#08090C"}
+                    stroke={champion ? "#FF3B00" : "#00E5FF"}
                     strokeWidth={champion ? 2 : 1}
                   />
                   <text
                     x={p.x}
                     y={p.y - 10}
                     textAnchor="middle"
-                    fill={champion ? "#ffd166" : "rgba(232,247,255,0.55)"}
+                    fill={champion ? "#FF3B00" : "rgba(244,246,249,0.55)"}
                     fontSize="8"
                     fontFamily="JetBrains Mono, monospace"
                   >

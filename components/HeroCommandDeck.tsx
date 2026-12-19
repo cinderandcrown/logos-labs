@@ -27,7 +27,7 @@ export function HeroCommandDeck() {
               <LogosBrandMark size={64} />
             </div>
             <p className="font-mono text-xs tracking-[0.32em] text-gold">
-              CINDER & CROWN LLC  ·  OPEN FRONTIER RESEARCH
+              CINDER & CROWN LLC  ·  GARAGE-156  ·  OPEN FRONTIER RESEARCH
             </p>
             <h1 className="font-display mt-4 max-w-4xl text-4xl leading-[0.95] tracking-[0.08em] text-white md:text-7xl">
               QUANTUM
@@ -52,7 +52,10 @@ export function HeroCommandDeck() {
           </div>
 
           <div className="hud-card hud-reticle grid gap-4 p-5">
-            <p className="font-mono text-[10px] tracking-[0.28em] text-violet">LIVE RECEIPT LOCK</p>
+            <p className="inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.28em] text-gold">
+              <span className="inline-block h-2 w-2 rounded-full bg-gold shadow-[0_0_10px_#FF3B00]" />
+              LIVE RECEIPT LOCK
+            </p>
             <dl className="grid grid-cols-2 gap-4 font-mono text-sm">
               <div>
                 <dt className="text-[10px] tracking-[0.2em] text-muted">TUNED S</dt>
