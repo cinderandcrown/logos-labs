@@ -1,6 +1,6 @@
 r"""
-LOGOS LAB - Experiment 3b: Periodic XY4 vs Fibonacci-timed Dynamical Decoupling on IBM Quantum Hardware
-Cinder & Crown QR Labs / LOGOS LAB - Station 3 (Phoenix rig)
+LOGOS Quantum Labs - Experiment 3b: Periodic XY4 vs Fibonacci-timed Dynamical Decoupling on IBM Quantum Hardware
+LOGOS Quantum Labs, a division of Cinder & Crown LLC - Station 3 (Phoenix rig)
 
 Hardware test of Experiment 3 (local QuTiP simulation: exp03_dd_xy4_vs_fibonacci.py)
 on real superconducting hardware (ibm_kingston, single qubit, interleaved SamplerV2 job).
@@ -438,7 +438,7 @@ def cmd_submit(args):
     job = sampler.run(isa_circuits, shots=args.shots)
     job_id = job.job_id()
     rec = {
-        "experiment": "LOGOS LAB Experiment 3b - XY4 vs Fibonacci DD on IBM Quantum hardware",
+        "experiment": "LOGOS Quantum Labs Experiment 3b - XY4 vs Fibonacci DD on IBM Quantum hardware",
         "job_id": job_id,
         "backend": backend.name,
         "qubit": int(args.qubit),

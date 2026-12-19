@@ -1,6 +1,7 @@
 {
-  "lab": "LOGOS Labs",
+  "lab": "LOGOS Quantum Labs",
   "organization": "Cinder & Crown LLC",
+  "affiliation": "a division of Cinder & Crown LLC",
   "organization_url": "https://cinderandcrown.si",
   "repository": "https://github.com/cinderandcrown/logos-labs",
   "constants": {

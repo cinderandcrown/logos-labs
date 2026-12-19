@@ -36,8 +36,8 @@ export function LogosBrandMark({
           <span className={`font-display block text-sm tracking-[0.18em] md:text-base ${word}`}>
             LOGOS<span className="text-[#FF3B00]">.</span>
           </span>
-          <span className={`mt-1 block whitespace-nowrap font-mono text-[9px] tracking-[0.16em] md:text-[10px] md:tracking-[0.22em] ${sub}`}>
-            LABS
+          <span className={`mt-1 block whitespace-nowrap font-mono text-[8px] tracking-[0.12em] md:text-[10px] md:tracking-[0.18em] ${sub}`}>
+            QUANTUM LABS
           </span>
         </span>
       ) : null}

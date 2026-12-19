@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LOGOS Labs Experiment 02 — 8-qubit prime / Fibonacci entanglement.
+"""LOGOS Quantum Labs Experiment 02 — 8-qubit prime / Fibonacci entanglement.
 
 Local Aer/QuTiP-style statevector study. Zero secrets. The published archive
 reports mean entanglement entropy versus 200 random baselines:
@@ -110,7 +110,7 @@ def main() -> None:
         random_scores.append(entropy_halves(apply_circuit(rng.random(8) * 2 * math.pi)))
 
     payload = {
-        "experiment": "LOGOS Labs Experiment 02 prime/Fibonacci entanglement",
+        "experiment": "LOGOS Quantum Labs Experiment 02 prime/Fibonacci entanglement",
         "published_receipts_bits": {
             "random_mean": 1.131,
             "primes": 1.417,

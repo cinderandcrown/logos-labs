@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LOGOS Labs Experiment 01 — local CHSH Bell inequality on Qiskit Aer.
+"""LOGOS Quantum Labs Experiment 01 — local CHSH Bell inequality on Qiskit Aer.
 
 Zero secrets. Default run uses 4096 shots to match the published Aer receipt
 S = 2.7935 ± 0.0224. Pass --shots 10000 to reproduce the configuration table.
@@ -135,7 +135,7 @@ def main() -> None:
     args = parser.parse_args()
 
     payload = {
-        "experiment": "LOGOS Labs Experiment 01 local CHSH",
+        "experiment": "LOGOS Quantum Labs Experiment 01 local CHSH",
         "shots": args.shots,
         "classical_bound": CLASSICAL,
         "tsirelson_bound": TSIRELSON,

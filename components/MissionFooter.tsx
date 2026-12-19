@@ -5,6 +5,12 @@ export function MissionFooter() {
     <footer className="mx-auto mt-16 max-w-7xl px-4 pb-16 md:px-6">
       <div className="hud-card hud-reticle p-6 md:p-8">
         <LogosBrandMark />
+        <p className="mt-4 font-display text-sm tracking-[0.16em] text-white md:text-base">
+          LOGOS Quantum Labs
+        </p>
+        <p className="mt-1 font-mono text-[11px] tracking-[0.12em] text-gold">
+          a division of Cinder &amp; Crown LLC
+        </p>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-white">
           “In the beginning was the Word, and the Word was with God, and the Word was God.
           He was with God in the beginning. Through him all things were made; without him
@@ -28,8 +34,8 @@ export function MissionFooter() {
             github.com/cinderandcrown/logos-labs
           </a>
         </div>
-        <p className="mt-6 font-mono text-[10px] tracking-[0.2em] text-muted">
-          CINDER & CROWN LLC  ·  LOGOS LABS  ·  MIT LICENSE
+        <p className="mt-6 font-mono text-[10px] tracking-[0.16em] text-muted">
+          LOGOS Quantum Labs  ·  a division of Cinder &amp; Crown LLC  ·  MIT LICENSE
         </p>
       </div>
     </footer>

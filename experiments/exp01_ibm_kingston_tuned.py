@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LOGOS Labs Experiment 01 — ibm_kingston tuned CHSH configuration.
+"""LOGOS Quantum Labs Experiment 01 — ibm_kingston tuned CHSH configuration.
 
 This script is zero-secret. It rebuilds the published circuit and mitigation
 settings, then stops. Hardware submission requires a local IBM Quantum account
@@ -63,7 +63,7 @@ def build_circuits():
 def main() -> None:
     circuits = build_circuits()
     payload = {
-        "experiment": "LOGOS Labs Experiment 01 ibm_kingston tuned CHSH",
+        "experiment": "LOGOS Quantum Labs Experiment 01 ibm_kingston tuned CHSH",
         "mode": "dry-run",
         "published_receipt": PUBLISHED,
         "circuits_openqasm": [circuit.qasm() if hasattr(circuit, "qasm") else str(circuit) for circuit in circuits],

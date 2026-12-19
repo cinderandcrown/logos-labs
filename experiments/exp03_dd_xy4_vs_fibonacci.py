@@ -1,5 +1,5 @@
 r"""
-LOGOS LAB - Experiment 3: Dynamical decoupling benchmark (XY4 vs Fibonacci-timed DD)
+LOGOS Quantum Labs - Experiment 3: Dynamical decoupling benchmark (XY4 vs Fibonacci-timed DD)
 ================================================================================
 100% local simulation ($0, no IBM Quantum usage). QuTiP 5 / NumPy / SciPy / Matplotlib.
 
@@ -248,7 +248,7 @@ def main():
                             interval_edges_fraction_of_t=None if edges is None else [round(float(e), 6) for e in edges])
 
     out = dict(
-        experiment="LOGOS LAB Experiment 3 - dynamical decoupling: XY4 vs Fibonacci-timed quasiperiodic DD",
+        experiment="LOGOS Quantum Labs Experiment 3 - dynamical decoupling: XY4 vs Fibonacci-timed quasiperiodic DD",
         cost="local simulation only, $0, no IBM Quantum runtime used",
         rig=platform.node(), python=sys.version.split()[0],
         versions=dict(qutip=qutip.__version__, numpy=np.__version__, scipy=scipy.__version__, matplotlib=matplotlib.__version__),
