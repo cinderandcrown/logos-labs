@@ -21,7 +21,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LOGOS. Labs // Garage-156 — Open Quantum Research Sandbox",
+  title: "LOGOS LABS // QUANTUM RESEARCH",
   description:
     "Cinder & Crown LLC open-source quantum research: verified IBM Kingston CHSH receipts, interactive Bell labs, and a 156-qubit Heron r2 explorer.",
 };

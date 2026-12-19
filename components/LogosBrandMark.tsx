@@ -37,7 +37,7 @@ export function LogosBrandMark({
             LOGOS<span className="text-[#FF3B00]">.</span>
           </span>
           <span className={`mt-1 block whitespace-nowrap font-mono text-[9px] tracking-[0.16em] md:text-[10px] md:tracking-[0.22em] ${sub}`}>
-            LABS // GARAGE-156
+            LABS
           </span>
         </span>
       ) : null}

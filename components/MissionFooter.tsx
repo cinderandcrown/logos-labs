@@ -29,7 +29,7 @@ export function MissionFooter() {
           </a>
         </div>
         <p className="mt-6 font-mono text-[10px] tracking-[0.2em] text-muted">
-          CINDER & CROWN LLC  ·  LOGOS. LABS // GARAGE-156  ·  MIT LICENSE
+          CINDER & CROWN LLC  ·  LOGOS LABS  ·  MIT LICENSE
         </p>
       </div>
     </footer>

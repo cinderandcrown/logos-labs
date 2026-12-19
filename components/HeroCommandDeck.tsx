@@ -27,7 +27,7 @@ export function HeroCommandDeck() {
               <LogosBrandMark size={64} />
             </div>
             <p className="font-mono text-xs tracking-[0.32em] text-gold">
-              CINDER & CROWN LLC  ·  GARAGE-156  ·  OPEN FRONTIER RESEARCH
+              CINDER & CROWN LLC  ·  LOGOS LABS // QUANTUM RESEARCH
             </p>
             <h1 className="font-display mt-4 max-w-4xl text-4xl leading-[0.95] tracking-[0.08em] text-white md:text-7xl">
               QUANTUM
