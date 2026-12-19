@@ -1,0 +1,184 @@
+{
+  "lab": "LOGOS Labs",
+  "organization": "Cinder & Crown LLC",
+  "organization_url": "https://cinderandcrown.si",
+  "repository": "https://github.com/cinderandcrown/logos-labs",
+  "constants": {
+    "classical_bound": 2,
+    "tsirelson_bound": 2.8284
+  },
+  "experiment_01": {
+    "title": "CHSH Bell inequality",
+    "local_aer_10000_shots": {
+      "A": {
+        "coherence": 0,
+        "angle_deg": 0,
+        "S": 2.012,
+        "theory": 2
+      },
+      "B": {
+        "coherence": 0,
+        "angle_deg": 45,
+        "S": 1.4576,
+        "theory": 1.4142
+      },
+      "C": {
+        "coherence": 0.5,
+        "angle_deg": 27,
+        "S": 2.275,
+        "theory": 2.236
+      },
+      "D": {
+        "coherence": 1,
+        "angle_deg": 45,
+        "S": 2.8356,
+        "theory": 2.8284
+      }
+    },
+    "aer_4096_shots": {
+      "S": 2.7935,
+      "stderr": 0.0224
+    },
+    "ibm_kingston_baseline": {
+      "date": "2026-12-19",
+      "backend": "ibm_kingston",
+      "processor": "156-qubit Heron r2",
+      "job_id": "dcjd3vu3bgfs73dotnd0",
+      "layout": "default",
+      "sampler": "SamplerV2 unmitigated",
+      "shots": 4096,
+      "qpu_seconds": 7,
+      "S": 2.6821,
+      "stderr": 0.0232,
+      "sigma_above_classical": 29.4
+    },
+    "ibm_kingston_tuned": {
+      "date": "2026-12-19",
+      "backend": "ibm_kingston",
+      "processor": "156-qubit Heron r2",
+      "job_id": "dcjdg7cs3rfc73basd70",
+      "pair": [
+        91,
+        98
+      ],
+      "optimization_level": 3,
+      "estimator": "EstimatorV2",
+      "resilience_level": 1,
+      "mitigation": [
+        "TREX",
+        "XY4"
+      ],
+      "shots": 4096,
+      "qpu_seconds": 8,
+      "S": 2.7937,
+      "stderr": 0.0218,
+      "gain_over_baseline": 0.1116,
+      "noise_gap_closed": 0.76,
+      "sigma_above_classical": 36.4
+    },
+    "champion_pair_calibration": {
+      "pair": [
+        91,
+        98
+      ],
+      "selected_out_of_pairs": 176,
+      "cz_gate_error": 0.00149,
+      "readout_error": {
+        "q91": 0.0022,
+        "q98": 0.00623
+      },
+      "t1_us": {
+        "q91": 300.2,
+        "q98": 201.4
+      },
+      "t2_us": {
+        "q91": 138.3,
+        "q98": 84.6
+      }
+    }
+  },
+  "experiment_02": {
+    "title": "8-qubit prime / Fibonacci entanglement versus 200 random baselines",
+    "random_mean_bits": 1.131,
+    "primes_bits": 1.417,
+    "prime_plus_fib_bits": 1.535,
+    "prime_xor_fib_bits": 1.219,
+    "pure_fibonacci_bits": 0.03,
+    "honest_note": "Pure Fibonacci collapsed to 0.030 bits because Fibonacci ratios approach integers, not because of new physics."
+  },
+  "experiment_03": {
+    "title": "XY4 versus Fibonacci dynamical decoupling (local simulation)",
+    "runtime": "local QuTiP simulation, $0, no IBM Quantum usage",
+    "script": "experiments/exp03_dd_xy4_vs_fibonacci.py",
+    "ideal_T2_eff_us": {
+      "FID": 138,
+      "Hahn": 369.6,
+      "XY4": 500.2,
+      "Fibonacci": 375.8,
+      "XY4x3": 569.5,
+      "Fib12": 538.2
+    },
+    "eps_2pct_T2_eff_us": {
+      "FID": 138,
+      "Hahn": 369.9,
+      "XY4": 495.6,
+      "Fibonacci": 371.9,
+      "XY4x3": 566.7,
+      "Fib12": 532.9
+    }
+  },
+  "experiment_03b": {
+    "title": "Periodic XY4 versus Fibonacci-timed dynamical decoupling on real IBM Quantum hardware",
+    "date": "2026-12-19",
+    "backend": "ibm_kingston",
+    "processor": "156-qubit Heron r2",
+    "qubit": 91,
+    "job_id": "dcjfoqe3bgfs73dp121g",
+    "design": "42 interleaved circuits (6 sequences x 7 matched delays 0..400 us), 1536 shots/circuit, SamplerV2, optimization_level=0, auto-DD disabled",
+    "qpu_seconds": 25.56,
+    "resource_units_used": 0.462446,
+    "calibration": {
+      "t1_us": 300.2,
+      "t2_us": 138.3,
+      "readout_error": 0.0022,
+      "sx_x_error": 0.000247,
+      "dt_ns": 4
+    },
+    "fitted_T2_eff_us": {
+      "FID": {
+        "value": 33.5,
+        "stderr": 1.4,
+        "R2": 0.857
+      },
+      "Fibonacci_4p": {
+        "value": 101.7,
+        "stderr": 3.7,
+        "R2": 0.986
+      },
+      "Fib12_12p": {
+        "value": 120.4,
+        "stderr": 4.3,
+        "R2": 0.989
+      },
+      "Hahn_1p": {
+        "value": 124.2,
+        "stderr": 4.4,
+        "R2": 0.992
+      },
+      "XY4_4p": {
+        "value": 129.4,
+        "stderr": 4.6,
+        "R2": 0.998
+      },
+      "XY4x3_12p": {
+        "value": 134.7,
+        "stderr": 4.8,
+        "R2": 0.983
+      }
+    },
+    "verdict": "Periodic XY4 beat Fibonacci at both matched pulse counts (+27.2% at 4 pulses, +11.9% at 12 pulses) and extended coherence 4.0x over FID.",
+    "script": "experiments/exp03b_ibm_dd_hardware.py",
+    "raw_results": "data/exp03b_ibm_dd_hardware.json",
+    "chart": "public/receipts/exp03b_ibm_dd_hardware.png"
+  }
+}
