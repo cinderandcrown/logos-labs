@@ -1,4 +1,6 @@
+import { ALNILAM_COORDINATES } from "@/lib/orionBelt";
 import { LogosBrandMark } from "./LogosBrandMark";
+import { OrionsBeltMark } from "./OrionsBeltMark";
 
 export function MissionFooter() {
   return (
@@ -21,6 +23,27 @@ export function MissionFooter() {
           research. PC 2.0 means quantum computers on your desk — open receipts, open scripts,
           and hardware claims that survive inspection.
         </p>
+        <div className="mt-8 border-t border-white/10 pt-6">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
+            <OrionsBeltMark
+              variant="plate"
+              markId="footer-orion"
+              className="h-auto w-full max-w-[22.5rem] shrink-0"
+            />
+            <div className="max-w-xl">
+              <p className="font-mono text-[10px] tracking-[0.22em] text-gold">
+                ORION&apos;S BELT · ALNILAM
+              </p>
+              <p className="mt-2 font-mono text-[11px] tracking-[0.12em] text-cyan">
+                {ALNILAM_COORDINATES.label}
+              </p>
+              <p className="mt-4 text-sm leading-7 text-white">
+                “Can you bind the chains of the Pleiades? Can you loosen Orion&apos;s belt?” —
+                Job 38:31
+              </p>
+            </div>
+          </div>
+        </div>
         <div className="mt-6 flex flex-wrap gap-4 font-mono text-xs tracking-[0.16em]">
           <a href="https://cinderandcrown.si" className="text-gold hover:text-white" target="_blank" rel="noreferrer">
             https://cinderandcrown.si
