@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useMemo, useState } from "react";
 import { HudCard } from "./HudCard";
+import { OrionsBeltMark } from "./OrionsBeltMark";
 
 const RECEIPTS = [
   {
@@ -70,11 +71,18 @@ export function ReceiptsArchive() {
 
   return (
     <HudCard id="receipts" className="mx-auto max-w-7xl">
-      <div className="mb-6">
-        <p className="font-mono text-[10px] tracking-[0.28em] text-violet">ARCHIVE</p>
-        <h2 className="font-display mt-2 text-2xl tracking-[0.12em] text-white md:text-3xl">
-          VERIFIED LAB RECEIPTS
-        </h2>
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="font-mono text-[10px] tracking-[0.28em] text-violet">ARCHIVE</p>
+          <h2 className="font-display mt-2 text-2xl tracking-[0.12em] text-white md:text-3xl">
+            VERIFIED LAB RECEIPTS
+          </h2>
+        </div>
+        <OrionsBeltMark
+          variant="emblem"
+          markId="archive-orion"
+          className="h-14 w-[5.9rem] shrink-0"
+        />
       </div>
 
       <div className="mb-4 flex flex-wrap gap-2">

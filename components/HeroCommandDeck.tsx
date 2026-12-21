@@ -1,4 +1,6 @@
+import { ALNILAM_COORDINATES } from "@/lib/orionBelt";
 import { LogosBrandMark } from "./LogosBrandMark";
+import { OrionsBeltMark } from "./OrionsBeltMark";
 
 const TICKER =
   "IBM_KINGSTON 156Q HERON r2  //  S = 2.7937 ± 0.0218  //  36.4σ BELL VIOLATION  //  $0 OPEN RESEARCH  //  Q91 ↔ Q98  //  TREX + XY4  //  JOB dcjdg7cs3rfc73basd70  //  ";
@@ -23,8 +25,24 @@ export function HeroCommandDeck() {
 
         <div className="grid items-end gap-10 py-16 lg:grid-cols-[1.2fr_0.8fr]">
           <div>
-            <div className="mb-6">
+            <div className="mb-6 flex flex-wrap items-center gap-5 md:gap-7">
               <LogosBrandMark size={64} />
+              <span className="hidden h-12 w-px bg-white/15 sm:block" aria-hidden="true" />
+              <div className="flex items-center gap-3">
+                <OrionsBeltMark
+                  variant="emblem"
+                  markId="hero-orion"
+                  className="h-[5.4rem] w-[9.1rem] shrink-0"
+                />
+                <div>
+                  <p className="font-mono text-[10px] tracking-[0.22em] text-gold">
+                    ALNILAM · ε ORI
+                  </p>
+                  <p className="mt-1 font-mono text-[9px] tracking-[0.12em] text-muted md:tracking-[0.16em]">
+                    {ALNILAM_COORDINATES.ra} · {ALNILAM_COORDINATES.dec}
+                  </p>
+                </div>
+              </div>
             </div>
             <p className="font-mono text-xs tracking-[0.22em] text-gold md:tracking-[0.32em]">
               LOGOS QUANTUM LABS
